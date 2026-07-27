@@ -306,7 +306,7 @@ section{
 ```
 
 ## OUTPUT
-
+![alt text](<Screenshot 2026-07-27 105748.png>)
 
 
 ## RESULT
